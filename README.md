@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/GowthamN-sp/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/GowthamN-sp/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/GowthamN-sp/LeetCode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/GowthamN-sp/LeetCode/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/GowthamN-sp/LeetCode/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/GowthamN-sp/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/GowthamN-sp/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/GowthamN-sp/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/GowthamN-sp/LeetCode/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/GowthamN-sp/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/GowthamN-sp/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/GowthamN-sp/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/GowthamN-sp/LeetCode/tree/master/0392-is-subsequence) |
@@ -310,4 +312,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/GowthamN-sp/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/GowthamN-sp/LeetCode/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/GowthamN-sp/LeetCode/tree/master/0226-invert-binary-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/GowthamN-sp/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
